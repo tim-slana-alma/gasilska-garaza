@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 122" fill="none">
+ <defs>
+  <pattern id="slats" width="4" height="5" patternUnits="userSpaceOnUse"><rect width="4" height="5" fill="#e1e6ec"/><path d="M0 4h4" stroke="#b3bfca"/></pattern>
+  <pattern id="steps" width="17" height="8" patternUnits="userSpaceOnUse"><rect x="4" width="3" height="8" fill="#748394"/></pattern>
+  <g id="tyre"><circle r="19" fill="#202c39"/><circle r="12" fill="#80909f"/><circle r="9" fill="#dee5ec"/><circle r="5" fill="#4a5968"/></g>
+ </defs>
+ <ellipse cx="121" cy="112" rx="117" ry="5" fill="#152331" opacity=".09"/>
+ <rect x="81" y="13" width="143" height="9" rx="2" fill="url(#steps)" stroke="#77899a" stroke-width="3"/>
+ <path d="M81 22v6m130-6v6" stroke="#323f4e" stroke-width="5"/>
+ <path d="M32 29v-7q0-5 5-5h9q5 0 5 5v7" fill="#438feb"/><path d="M36 21v4" stroke="#caedff" stroke-width="3"/>
+ <rect x="19" y="63" width="202" height="31" rx="3" fill="#34404d"/>
+ <rect x="83" y="27" width="145" height="59" rx="3" fill="#d53121"/>
+ <rect x="81" y="25" width="149" height="5" rx="2" fill="#a2afbb"/>
+ <path d="M86 78h140" stroke="#ffdb6c" stroke-width="5"/>
+ <path d="M91 34h36v37H91zm42 0h45v37h-45zm51 0h36v37h-36z" fill="url(#slats)" stroke="#6c7580" stroke-width="1.4"/>
+ <path d="M105 67h9m36 0h10m37 0h10" stroke="#556474" stroke-width="3" stroke-linecap="round"/>
+ <path d="M13 57l9-24q2-5 8-5h45q4 0 4 5v53H12Z" fill="#e33c2a"/>
+ <path d="M26 35h23v23H18zm28 0h17v23H54Z" fill="#29405a"/>
+ <path d="M28 37h15L23 56h-2Z" fill="#60819b"/>
+ <path d="M51 31v53" stroke="#b22921" stroke-width="1.5"/>
+ <path d="M12 66h67" stroke="#ffdb6c" stroke-width="5"/>
+ <path d="M40 62h6m18 0h5" stroke="#253442" stroke-width="2.5" stroke-linecap="round"/>
+ <path d="M22 40H10v14" stroke="#354250" stroke-width="3"/><rect x="6" y="44" width="7" height="13" rx="2" fill="#293340"/>
+ <path d="M12 74h11v7H12Z" fill="#fff4cc"/><path d="M7 85h22v10H7zm196 0h28v10h-28z" fill="#8d9ba9"/>
+ <path d="M24 96a24 24 0 0 1 48 0m82 0a24 24 0 0 1 48 0" fill="#34404d"/>
+ <use href="#tyre" x="48" y="94"/><use href="#tyre" x="178" y="94"/>
+ <rect x="88" y="87" width="57" height="10" rx="2" fill="#75889b"/><path d="M94 91h45" stroke="#bdc9d4" stroke-width="2"/>
+</svg>
